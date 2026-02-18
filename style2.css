@@ -1,0 +1,77 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* ใช้ภาพพื้นหลังของคุณ หรือถ้าภาพไม่ขึ้นจะแสดงเป็นสีตามรูป */
+    background-image: url('พื้นหลัง.png');
+    background-color: #FFC094; /* สีส้มอ่อนใกล้เคียงกับในรูป */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Kanit', sans-serif;
+    min-height: 100vh;
+}
+
+.profile-page {
+    padding: 40px;
+}
+
+/* แก้ไขส่วนนี้เพื่อให้หัวข้ออยู่ตรงกลาง */
+.header-title {
+    font-size: 3rem;
+    color: #000;
+    margin-bottom: 50px;
+    text-align: center; /* ดันข้อความมาไว้กึ่งกลางหน้าจอ */
+    width: 100%;        /* มั่นใจว่ากินพื้นที่เต็มความกว้างเพื่อให้อยู่กลางจริง */
+}
+
+/* จัดกลุ่มเนื้อหาให้เยื้องมาทางขวาตามรูป */
+.content-container {
+    margin-left: 50%; /* ปรับระยะเยื้องซ้ายตามความเหมาะสม */
+}
+
+.info-group {
+    margin-bottom: 40px;
+}
+
+.info-group p {
+    font-size: 1.5rem;
+    line-height: 1.8; /* เว้นระยะบรรทัด */
+    color: #000;
+}
+
+
+.info-group {
+    margin-bottom: 40px;
+}
+
+.info-group p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #000;
+}
+
+/* ตกแต่งปุ่ม Next */
+.btn-next {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 40px;
+    background-color: #007AFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-next:hover {
+    background-color: #0056b3;
+    transform: translateX(10px);
+}

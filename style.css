@@ -1,0 +1,47 @@
+/* การจัดวางหน้ากระดาษ */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3a678; /* สีส้มตามรูป */
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(50px, 10vw, 80px); /* ย่อขยายตามขนาดหน้าจอ */
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 40px;
+}
+
+/* สไตล์ของปุ่ม */
+.btn-enter {
+    display: inline-block;
+    background-color: #9b66ff; /* สีม่วงสว่าง */
+    color: white;
+    padding: 16px 50px;
+    font-size: 22px;
+    font-family: 'Tahoma', sans-serif;
+    text-decoration: none;
+    border-radius: 50px; /* ทำให้ปุ่มโค้งมน */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* เพิ่มเงานุ่มๆ */
+    transition: all 0.3s ease; /* ทำให้การเปลี่ยนสีนุ่มนวล */
+}
+
+/* เมื่อเอาเมาส์ไปวาง (Hover) */
+.btn-enter:hover {
+    background-color: #834fe6; /* สีม่วงเข้มขึ้น */
+    transform: translateY(-3px); /* ลอยขึ้นเล็กน้อย */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* เมื่อคลิก (Active) */
+.btn-enter:active {
+    transform: translateY(1px); /* กดแล้วบุ๋มลง */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}

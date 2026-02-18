@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>หน้าที่สอง</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("พื้นหลัง2.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        /* หัวข้อ */
+        .content {
+            position: absolute;
+            top: 25px;
+            right: 40px;
+            text-align: right;
+            color: black;
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        /* กล่องข้อความติดต่อ */
+.contact-box {
+    position: absolute;
+    top: 90px;
+    right: 400px;
+    text-align: right;
+    font-size: 48px;     /* ปรับขนาดตัวอักษรตรงนี้ */
+    line-height: 200px;   /* เพิ่มระยะห่างบรรทัด */
+}
+
+
+        
+
+        .contact-item {
+            margin-bottom: 23px;
+            font-size: 40px;
+            color: black;
+        }
+
+        /* ปุ่มย้อนกลับ */
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body>
+
+    <button class="back-button" onclick="window.location.href='index.html'">
+        ⬅ กลับหน้าหลัก
+    </button>
+
+    <!-- หัวข้อ -->
+    <div class="content">
+        Contact channels
+    </div>
+
+   <!-- ข้อความติดต่อ -->
+<div class="contact-box">
+
+    <div class="contact-item">
+        <a href="https://www.instagram.com/m.mil_19" target="_blank">
+            m.mil_19
+        </a>
+    </div>
+
+    <div class="contact-item">
+        <a href="https://www.tiktok.com/@m.m3i_" target="_blank">
+            @m.m3i_
+        </a>
+    </div>
+
+    <div class="contact-item">
+        <a href="https://www.facebook.com/" target="_blank">
+            MN PK
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
